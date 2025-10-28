@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind Page</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-[#030712] text-white">
+    <!-- Navigation -->
+    <nav class="flex justify-between items-center p-5">
+      <!-- Left -->
+      <div class="flex items-center gap-3">
+        <a href="#"
+          ><img src="images-removebg-preview.png" alt="Logo" class="w-10"
+        /></a>
+        <a href="#" class="hover:text-sky-500">tailwindcss</a>
+        <a
+          href="#"
+          class="bg-gray-900 px-2 py-1 rounded flex items-center gap-1 hover:bg-gray-800"
+        >
+          v-4.1 <i class="fa-solid fa-angle-down"></i>
+        </a>
+      </div>
+
+      <!-- Right -->
+      <div class="flex items-center gap-3">
+        <button
+          class="flex items-center gap-2 bg-[#2a2a3b] text-gray-400 px-4 py-1 rounded-full text-sm hover:bg-gray-700 transition"
+        >
+          <i class="fa-solid fa-magnifying-glass text-lg"></i>
+          <span class="font-mono"><i class="fa-solid fa-command"></i>K</span>
+        </button>
+        <a href="#" class="hover:text-sky-500">Docs</a>
+        <a href="#" class="hover:text-sky-500">Blog</a>
+        <a href="#" class="hover:text-sky-500">Showcase</a>
+        <a href="#" class="hover:text-sky-500">Sponsor</a>
+        <a href="#" class="px-2 border border-dashed border-blue-500 rounded"
+          >Plus</a
+        >
+        <a href="#"><img src="github.png" alt="GitHub" class="w-8" /></a>
+      </div>
+    </nav>
+
+    <!-- First Section -->
+    <section class="h-screen flex">
+      <!-- Left Sidebar -->
+      <div class="w-12 bg-[#030712] border border-gray-400"></div>
+
+      <!-- Main Content -->
+      <div class="flex-1 bg-black px-8 py-10 overflow-y-auto">
+        <main class="space-y-6">
+          <p class="text-neutral-500 text-5xl tracking-tight">
+            text-5xl text-white tracking-tighter text-balance
+          </p>
+          <h1 class="text-8xl font-bold">
+            Rapidly build modern websites without ever leaving your HTML
+          </h1>
+          <p class="text-lg font-medium text-neutral-500">
+            text-lg text-white font-medium
+          </p>
+          <h2 class="text-2xl text-neutral-500">
+            A utility-first CSS framework packed with classes like
+            <span class="text-sky-500">flex, pt-4, text-center</span> and
+            <span class="text-sky-500">rotate-90</span> that can be composed to
+            build any design, directly in your markup.
+          </h2>
+
+          <div class="flex gap-4 mt-5">
+            <button
+              class="bg-zinc-500 h-9 w-36 rounded-lg hover:bg-zinc-600 transition"
+            >
+              Get Started
+            </button>
+            <input
+              type="text"
+              placeholder="Quick search"
+              class="border h-9 w-72 rounded-xl px-4 text-black"
+            />
+          </div>
+        </main>
+
+        <!-- Image Section -->
+        <section class="mt-12 grid grid-cols-12 gap-4">
+          <div class="col-span-8 p-4 border border-gray-400">
+            <img
+              src="Screenshot 2025-09-06 at 6.38.47 PM.png"
+              alt="Screenshot"
+              class="w-full rounded-lg"
+            />
+          </div>
+          <div class="col-span-4 p-4 border border-gray-400 text-center">
+            <div class="inline-block border-8 border-red-500 p-2 rounded-lg">
+              <img src="cover.de1997f7.png" alt="Cover" class="mx-auto red" />
+              <div class="mt-4">
+                <h1 class="text-2xl font-bold">Class Warfare</h1>
+                <p class="text-sky-500">The Anti-Patterns</p>
+                <p>No.4 2025</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Sponsors Section -->
+        <section class="mt-12 space-y-4">
+          <span class="text-sky-500">SPONSERS</span>
+          <h1 class="text-5xl font-bold">Supported by the best.</h1>
+          <p class="text-neutral-500">text-base text-white</p>
+          <h2 class="text-neutral-500">
+            Tailwind is supported by incredible partners and sponsors who make
+            it possible for a team of talented designers and engineers to
+            maintain the framework full-time.
+          </h2>
+          <button
+            class="bg-zinc-500 h-9 w-40 rounded-lg hover:bg-zinc-600 transition mt-4"
+          >
+            Become a sponsor
+          </button>
+        </section>
+      </div>
+
+      <!-- Right Sidebar -->
+      <div class="w-12 bg-[#030712] border border-gray-400"></div>
+    </section>
+  </body>
+</html>
